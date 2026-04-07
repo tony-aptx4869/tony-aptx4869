@@ -1,6 +1,8 @@
 # Live long and prosper! 🖖🏻🖖🏻🖖🏻
 --- Hello from Vulcan.
 
+# Per Aspera Ad Astra
+
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=tony-aptx4869.readme)
 [![GitHub followers](https://img.shields.io/github/followers/tony-aptx4869?style=social)](https://github.com/tony-aptx4869?tab=followers)
 [![GitHub User's stars](https://img.shields.io/github/stars/tony-aptx4869?affiliations=OWNER%2CCOLLABORATOR%2CORGANIZATION_MEMBER&style=social)](https://github.com/tony-aptx4869)
@@ -19,7 +21,7 @@
 
 ## Operating Systems
 
-[![macOS Sequoia 15.6.1](https://img.shields.io/badge/macOS%20Sequoia%2015.6.1-f0403c?style=for-the-badge&logo=apple&logoColor=ffffff)](https://www.apple.com/macos)
+[![macOS Tahoe 26](https://img.shields.io/badge/macOS%20Tahoe%2026-f0403c?style=for-the-badge&logo=apple&logoColor=ffffff)](https://www.apple.com/macos)
 [![Windows 11](https://img.shields.io/badge/Windows%2011-003bf9?style=for-the-badge&logo=windows&logoColor=ffffff)](https://www.microsoft.com/windows/windows-11)
 
 [![Ubuntu 22.04 LTS](https://img.shields.io/badge/Ubuntu%2022.04%20LTS-5a1739?style=flat-square&logo=ubuntu&logoColor=ffffff)](https://ubuntu.com)
